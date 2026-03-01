@@ -1,0 +1,68 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kafka-producer
+  namespace: kafka-test
+spec:
+  replicas: 1  # Solo necesitamos uno para generar mensajes de prueba
+  selector:
+    matchLabels:
+      app: kafka-producer
+  template:
+    metadata:
+      labels:
+        app: kafka-producer
+    spec:
+      containers:
+      - name: producer
+        image: registry-hades:32768/kafka-producer:1.1
+        ports:
+        - containerPort: 8081
+        
+        envFrom:
+        - configMapRef:
+            name: kafka-producer-config
+        
+        env:
+        - name: POD_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.name
+        
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "100m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+        
+        livenessProbe:
+          httpGet:
+            path: /actuator/health
+            port: 8081
+          initialDelaySeconds: 60
+          periodSeconds: 10
+        
+        readinessProbe:
+          httpGet:
+            path: /actuator/health/readiness
+            port: 8081
+          initialDelaySeconds: 30
+          periodSeconds: 5
+
+---
+# Service para poder hacer port-forward desde tu máquina
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka-producer
+  namespace: kafka-test
+spec:
+  selector:
+    app: kafka-producer
+  ports:
+  - port: 8081
+    targetPort: 8081
+  type: ClusterIP  # Solo accesible dentro del cluster
+                   # Port-forward se encarga del acceso externo

@@ -1,0 +1,58 @@
+spring:
+  application:
+    name: kafka-consumer
+
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+    consumer:
+      group-id: ${KAFKA_GROUP_ID:test-consumer-group}
+      auto-offset-reset: earliest
+      enable-auto-commit: false  # ← Commit manual para control total
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+
+      # Configuración crítica para evitar rebalanceos
+      max-poll-records: ${KAFKA_MAX_POLL_RECORDS:10}  # Reduce si tus mensajes tardan mucho
+
+      properties:
+        # CRÍTICO: Tiempo máximo entre polls
+        max.poll.interval.ms: ${KAFKA_MAX_POLL_INTERVAL_MS:300000}  # 5 minutos
+
+        # CRÍTICO: Timeout de sesión
+        session.timeout.ms: ${KAFKA_SESSION_TIMEOUT_MS:300000}  # 5 minutos
+
+        # Heartbeat cada 3 segundos (debe ser < session.timeout.ms)
+        heartbeat.interval.ms: 3000
+
+        # Deserialización JSON
+        spring.json.trusted.packages: "com.example.model"
+        spring.json.value.default.type: com.example.model.Message
+
+# Servidor web
+server:
+  port: 8080
+
+# Actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+  health:
+    livenessstate:
+      enabled: true
+    readinessstate:
+      enabled: true
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
+    org.apache.kafka: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg - [POD: ${POD_NAME:local}]%n"

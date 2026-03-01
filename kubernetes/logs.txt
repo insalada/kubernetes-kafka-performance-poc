@@ -1,0 +1,151 @@
+kafka-consumer-669fcbf8c6-m2cxb consumer 
+kafka-consumer-669fcbf8c6-m2cxb consumer   .   ____          _            __ _ _
+kafka-consumer-669fcbf8c6-rclq8 consumer 
+kafka-consumer-669fcbf8c6-rclq8 consumer   .   ____          _            __ _ _
+kafka-consumer-669fcbf8c6-rclq8 consumer  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+kafka-consumer-669fcbf8c6-rclq8 consumer ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+kafka-consumer-669fcbf8c6-rclq8 consumer  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+kafka-consumer-669fcbf8c6-rclq8 consumer   '  |____| .__|_| |_|_| |_\__, | / / / /
+kafka-consumer-669fcbf8c6-rclq8 consumer  =========|_|==============|___/=/_/_/_/
+kafka-consumer-669fcbf8c6-m2cxb consumer  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+kafka-consumer-669fcbf8c6-m2cxb consumer ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+kafka-consumer-669fcbf8c6-m2cxb consumer  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+kafka-consumer-669fcbf8c6-m2cxb consumer   '  |____| .__|_| |_|_| |_\__, | / / / /
+kafka-consumer-669fcbf8c6-v8smw consumer 
+kafka-consumer-669fcbf8c6-v8smw consumer   .   ____          _            __ _ _
+kafka-consumer-669fcbf8c6-v8smw consumer  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+kafka-consumer-669fcbf8c6-v8smw consumer ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+kafka-consumer-669fcbf8c6-v8smw consumer  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+kafka-consumer-669fcbf8c6-v8smw consumer   '  |____| .__|_| |_|_| |_\__, | / / / /
+kafka-consumer-669fcbf8c6-m2cxb consumer  =========|_|==============|___/=/_/_/_/
+kafka-consumer-669fcbf8c6-m2cxb consumer 
+kafka-consumer-669fcbf8c6-rclq8 consumer 
+kafka-consumer-669fcbf8c6-v8smw consumer  =========|_|==============|___/=/_/_/_/
+kafka-consumer-669fcbf8c6-v8smw consumer 
+kafka-consumer-669fcbf8c6-v8smw consumer  :: Spring Boot ::               (v3.5.10)
+kafka-consumer-669fcbf8c6-v8smw consumer 
+kafka-consumer-669fcbf8c6-m2cxb consumer  :: Spring Boot ::               (v3.5.10)
+kafka-consumer-669fcbf8c6-m2cxb consumer 
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:28:59 - Starting KafkaConsumerK8sApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 1 (/app/app.jar started by root in /app) - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-rclq8 consumer  :: Spring Boot ::               (v3.5.10)
+kafka-consumer-669fcbf8c6-rclq8 consumer 
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:32 - Starting KafkaConsumerK8sApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 1 (/app/app.jar started by root in /app) - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:32 - No active profile set, falling back to 1 default profile: "default" - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:04 - Starting KafkaConsumerK8sApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 1 (/app/app.jar started by root in /app) - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:04 - No active profile set, falling back to 1 default profile: "default" - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:10 - Tomcat initialized with port 8080 (http) - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:11 - Starting service [Tomcat] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:28:59 - No active profile set, falling back to 1 default profile: "default" - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:05 - Tomcat initialized with port 8080 (http) - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:05 - Starting service [Tomcat] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:11 - Starting Servlet engine: [Apache Tomcat/10.1.50] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:11 - Initializing Spring embedded WebApplicationContext - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:11 - Root WebApplicationContext: initialization completed in 7099 ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:39 - Tomcat initialized with port 8080 (http) - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:39 - Starting service [Tomcat] - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:39 - Starting Servlet engine: [Apache Tomcat/10.1.50] - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:40 - Initializing Spring embedded WebApplicationContext - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:40 - Root WebApplicationContext: initialization completed in 7703 ms - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:45 - Exposing 3 endpoints beneath base path '/actuator' - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:47 - Tomcat started on port 8080 (http) with context path '/' - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:48 - Started KafkaConsumerK8sApplication in 19.114 seconds (process running for 23.132) - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:58 - Initializing Spring DispatcherServlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:58 - Initializing Servlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 07:59:58 - Completed initialization in 52 ms - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 08:00:09 - 🔄 [kafka-consumer-669fcbf8c6-rclq8] REBALANCEO #1 → Particiones ASIGNADAS: [test-topic-0] - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-rclq8 consumer 2026-02-18 08:00:09 - test-consumer-group: partitions assigned: [test-topic-0] - [POD: kafka-consumer-669fcbf8c6-rclq8]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:15 - Exposing 3 endpoints beneath base path '/actuator' - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:16 - Tomcat started on port 8080 (http) with context path '/' - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:17 - Started KafkaConsumerK8sApplication in 16.001 seconds (process running for 17.477) - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:23 - 🔄 [kafka-consumer-669fcbf8c6-v8smw] REBALANCEO #1 → Particiones ASIGNADAS: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:23 - test-consumer-group: partitions assigned: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:31 - Initializing Spring DispatcherServlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:31 - Initializing Servlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:29:31 - Completed initialization in 3 ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:27 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:0 MsgId:4 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:27 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:52 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:0 MsgId:4 | Tardó:25014ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:52 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:1 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:52 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:1 MsgId:6 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:33:52 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:17 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:1 MsgId:6 | Tardó:25000ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:05 - Starting Servlet engine: [Apache Tomcat/10.1.50] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:17 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:2 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:17 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:2 MsgId:10 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:17 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:06 - Initializing Spring embedded WebApplicationContext - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:06 - Root WebApplicationContext: initialization completed in 6110 ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:11 - Exposing 3 endpoints beneath base path '/actuator' - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:11 - Tomcat started on port 8080 (http) with context path '/' - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:12 - Started KafkaConsumerK8sApplication in 14.189 seconds (process running for 15.451) - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:23 - 🔄 [kafka-consumer-669fcbf8c6-m2cxb] REBALANCEO #1 → Particiones ASIGNADAS: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:23 - test-consumer-group: partitions assigned: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:27 - Initializing Spring DispatcherServlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:27 - Initializing Servlet 'dispatcherServlet' - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:42 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:2 MsgId:10 | Tardó:25002ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:42 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:3 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:29:27 - Completed initialization in 4 ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:27 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:0 MsgId:0 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:27 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:52 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:0 MsgId:0 | Tardó:25004ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:52 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:1 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:52 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:1 MsgId:2 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:33:52 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:17 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:1 MsgId:2 | Tardó:25002ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:17 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:2 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:17 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:2 MsgId:3 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:17 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:42 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:3 MsgId:12 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:34:42 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:42 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:2 MsgId:3 | Tardó:25003ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:07 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:3 MsgId:12 | Tardó:25002ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:07 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:4 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:07 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:4 MsgId:13 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:42 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:3 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:42 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:3 MsgId:9 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:34:42 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:07 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:3 MsgId:9 | Tardó:25002ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:07 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:4 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:07 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:4 MsgId:16 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:07 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:07 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:32 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:4 MsgId:13 | Tardó:24991ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:32 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:5 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:32 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:5 MsgId:14 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:32 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:4 MsgId:16 | Tardó:24992ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:32 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:5 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:32 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:32 - ▶ [kafka-consumer-669fcbf8c6-m2cxb] INICIO - Partition:2 Offset:5 MsgId:29 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:32 - ⚠️  [kafka-consumer-669fcbf8c6-m2cxb] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:57 - ✅ [kafka-consumer-669fcbf8c6-m2cxb] FIN - Partition:2 Offset:5 MsgId:29 | Tardó:25003ms - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-17 17:35:57 - 📊 [kafka-consumer-669fcbf8c6-m2cxb] Stats → Procesados:6 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-18 07:59:51 - test-consumer-group: partitions revoked: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-18 07:59:51 - 🔄 [kafka-consumer-669fcbf8c6-m2cxb] REBALANCEO → Particiones REVOCADAS: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-18 08:00:09 - 🔄 [kafka-consumer-669fcbf8c6-m2cxb] REBALANCEO #2 → Particiones ASIGNADAS: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-m2cxb consumer 2026-02-18 08:00:09 - test-consumer-group: partitions assigned: [test-topic-2] - [POD: kafka-consumer-669fcbf8c6-m2cxb]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:57 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:5 MsgId:14 | Tardó:25001ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:57 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:6 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:57 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:6 MsgId:18 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:35:57 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:22 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:6 MsgId:18 | Tardó:25009ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:22 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:7 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:22 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:7 MsgId:19 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:22 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:47 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:7 MsgId:19 | Tardó:25007ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:47 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:8 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:47 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:8 MsgId:20 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:36:47 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:12 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:8 MsgId:20 | Tardó:24974ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:12 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:9 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:12 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:9 MsgId:24 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:12 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:37 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:9 MsgId:24 | Tardó:25029ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:37 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:10 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:37 - ▶ [kafka-consumer-669fcbf8c6-v8smw] INICIO - Partition:1 Offset:10 MsgId:26 | Procesando durante 25000ms... - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:37:37 - ⚠️  [kafka-consumer-669fcbf8c6-v8smw] PELIGRO: processingTimeMs=25000ms está cerca o supera max.poll.interval.ms=20000ms → probable REBALANCEO - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:38:02 - ✅ [kafka-consumer-669fcbf8c6-v8smw] FIN - Partition:1 Offset:10 MsgId:26 | Tardó:25003ms - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-17 17:38:02 - 📊 [kafka-consumer-669fcbf8c6-v8smw] Stats → Procesados:11 Rebalanceos:1 - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-18 07:59:51 - test-consumer-group: partitions revoked: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-18 07:59:51 - 🔄 [kafka-consumer-669fcbf8c6-v8smw] REBALANCEO → Particiones REVOCADAS: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-18 08:00:09 - 🔄 [kafka-consumer-669fcbf8c6-v8smw] REBALANCEO #2 → Particiones ASIGNADAS: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]
+kafka-consumer-669fcbf8c6-v8smw consumer 2026-02-18 08:00:09 - test-consumer-group: partitions assigned: [test-topic-1] - [POD: kafka-consumer-669fcbf8c6-v8smw]

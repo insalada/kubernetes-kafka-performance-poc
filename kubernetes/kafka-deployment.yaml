@@ -1,0 +1,87 @@
+#Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka # Nombre DNS: kafka.kafka-test.svc.cluster.local
+  namespace: kafka-test
+spec:
+  ports:
+    - port: 9092
+      name: kafka
+  clusterIP: None
+  # Un headless service NO tiene IP virtual
+  # Permite acceso directo a cada pod: kafka-0.kafka, kafka-1.kafka, etc.
+
+  selector:
+    app: kafka # Selecciona pods con esta etiqueta
+
+
+
+
+---
+#StatefulSet
+apiVersion: apps/v1
+kind: StatefulSet # NO es Deployment - garantiza identidad estable
+metadata:
+  name: kafka
+  namespace: kafka-test
+spec:
+  serviceName: kafka # ← Se asocia al Service headless definido arriba
+  replicas: 1 # Un solo broker para mi POC
+  selector:
+    matchLabels:
+      app: kafka # Los pods deben tener este label
+
+  template:
+    metadata:
+      labels:
+        app: kafka
+    spec:
+      containers:
+      - name: kafka
+        image: apache/kafka:latest
+        ports:
+        - containerPort: 9092 # Puerto Kafka (clientes)
+        env:
+        - name: KAFKA_AUTO_CREATE_TOPICS_ENABLE
+          value: "false"   # Kafka ya no creará topics automáticamente
+
+        - name: KAFKA_NODE_ID
+          value: "0" # ID único del broker (en cluster sería 0,1,2...)
+        - name: KAFKA_PROCESS_ROLES
+          value: "controller,broker" # Modo KRaft (sin Zookeeper)
+          # controller = gestiona el cluster
+          # broker = maneja mensajes
+        - name: KAFKA_LISTENERS
+          value: "PLAINTEXT://:9092,CONTROLLER://:9093"
+          # Define en qué puertos escucha:
+          # - PLAINTEXT:9092 → clientes (producers/consumers)
+          # - CONTROLLER:9093 → comunicación interna del cluster
+        - name: KAFKA_ADVERTISED_LISTENERS
+          value: "PLAINTEXT://kafka-0.kafka.kafka-test.svc.cluster.local:9092"
+          # Importante: dirección que anuncian a los clientes
+          # Debe ser el DNS completo del pod
+
+        - name: KAFKA_LISTENER_SECURITY_PROTOCOL_MAP
+          value: "CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT"
+          # Mapea cada listener a un protocolo de seguridad
+          # PLAINTEXT = sin encriptación (OK para desarrollo)
+        - name: KAFKA_CONTROLLER_QUORUM_VOTERS
+          value: "0@kafka-0.kafka.kafka-test.svc.cluster.local:9093"
+          # En modo KRaft, define los controladores del cluster
+          # Formato: ID@hostname:puerto
+          # kafka-0.kafka es el DNS del pod 0
+        - name: KAFKA_CONTROLLER_LISTENER_NAMES
+          value: "CONTROLLER"
+          # Nombre del listener usado para elecciones de controlador
+        - name: KAFKA_INTER_BROKER_LISTENER_NAME
+          value: "PLAINTEXT"
+        
+        - name: KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR
+          value: "1"  # Solo 1 broker, no podemos replicar más
+        
+        - name: KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR
+          value: "1"
+        
+        - name: KAFKA_TRANSACTION_STATE_LOG_MIN_ISR
+          value: "1"

@@ -1,0 +1,33 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: kafka-topic-creator
+  namespace: kafka-test
+spec:
+  template:
+    spec:
+      restartPolicy: OnFailure  # Si falla, reintenta. No como Deployment (Always)
+      containers:
+      - name: topic-creator
+        image: apache/kafka:latest
+        command:
+        - /bin/bash
+        - -c
+        - |
+          echo "Esperando a que Kafka esté listo..."
+          sleep 15
+          
+          /opt/kafka/bin/kafka-topics.sh \
+            --bootstrap-server kafka.kafka-test.svc.cluster.local:9092 \
+            --create \
+            --if-not-exists \
+            --topic test-topic \
+            --partitions 3 \
+            --replication-factor 1
+          
+          echo "Topic creado. Verificando..."
+          
+          /opt/kafka/bin/kafka-topics.sh \
+            --bootstrap-server kafka.kafka-test.svc.cluster.local:9092 \
+            --describe \
+            --topic test-topic

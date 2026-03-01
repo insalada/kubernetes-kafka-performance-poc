@@ -1,0 +1,72 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kafka-consumer
+  namespace: kafka-test
+spec:
+  replicas: 3  # ← Aquí tus 3 réplicas
+
+  selector:
+    matchLabels:
+      app: kafka-consumer # Identifica qué pods pertenecen a este Deployment
+
+  template:
+    metadata:
+      labels:
+        app: kafka-consumer # Debe coincidir con selector.matchLabels
+    spec:
+      containers:
+      - name: consumer
+        image: registry-hades:32768/kafka-consumer:1.2  # Mi imagen docker
+
+        # Puertos que expone el contenedor
+        ports:
+        - containerPort: 8080  # Spring Boot por defecto
+
+        # Inyecta TODAS las variables del ConfigMap de una vez
+        envFrom:
+        - configMapRef:
+            name: kafka-consumer-config
+
+        env:
+        - name: POD_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.name # Inyecta el nombre del pod
+              # Resultado: kafka-consumer-7d8f9c-xyz123
+
+        - name: POD_NAMESPACE
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.namespace
+        
+        - name: POD_IP
+          valueFrom:
+            fieldRef:
+              fieldPath: status.podIP
+        
+        # Límites de recursos - MUY IMPORTANTE en producción
+        resources:
+          requests: # Recursos MÍNIMOS garantizados
+            memory: "256Mi" # Kubernetes reserva este mínimo
+            cpu: "100m" # 100 milicores = 0.1 CPU
+          limits: # Recursos MÁXIMOS permitidos
+            memory: "512Mi" # Si excede esto → Kubernetes lo mata (OOMKilled)
+            cpu: "500m" # Puede usar hasta 0.5 CPU
+
+        # Health checks - Kubernetes usa esto para saber si el pod está bien
+        livenessProbe:  # ¿Está vivo? Si falla → lo reinicia
+          httpGet:
+            path: /actuator/health
+            port: 8080
+          initialDelaySeconds: 60  # Espera 60s después de arrancar
+          periodSeconds: 10        # Chequea cada 10s
+          failureThreshold: 3      # Si falla 3 veces → reinicia
+        
+        readinessProbe:  # ¿Está listo para recibir tráfico?
+          httpGet:
+            path: /actuator/health/readiness
+            port: 8080
+          initialDelaySeconds: 30
+          periodSeconds: 5
+          failureThreshold: 3

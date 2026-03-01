@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kafka-consumer-config
+  namespace: kafka-test
+data:
+  KAFKA_BOOTSTRAP_SERVERS: "kafka:9092"
+  KAFKA_GROUP_ID: "test-consumer-group" # Todos los consumers con el mismo group.id comparten particiones
+  KAFKA_MAX_POLL_RECORDS: "5"
+  KAFKA_MAX_POLL_INTERVAL_MS: "20000" # 20 segundos - clave para evitar rebalanceos (MUY IMPORTANTE)
+          # Tiempo máximo entre dos llamadas a poll()
+          # Si tardas más → Kafka asume que estás muerto → REBALANCEO
+  KAFKA_SESSION_TIMEOUT_MS: "45000" # 20 segundos - Debe ser mayor que max.poll.interval.ms
+          # Tiempo máximo sin heartbeat antes de considerarse muerto
+  KAFKA_TOPIC_NAME: "test-topic"
+  PROCESSING_TIME_MS: "25000"  # 25s > 20s de timeout de max.poll.interval → REBALANCEO garantizado
